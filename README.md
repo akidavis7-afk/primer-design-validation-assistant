@@ -2,6 +2,8 @@
 
 Validates PCR, sequencing and mutagenesis primer pairs using a reusable CLI + Streamlit interface.
 
+[Click here to view the Live Interactive Web App Demo](https://primer-design-validation-assistant-gwtqyh2yxcfcqbrzqnnjda.streamlit.app/)
+
 ## Features
 
 - GC percentage, length and Wallace-rule melting temperature
